@@ -6,9 +6,9 @@ This is a program that calculates the average of a list of numbers
 """
 
 
-from os import name
 import time
 import random
+import stats
 
 
 def location() -> None:
@@ -30,6 +30,7 @@ def location() -> None:
     return indice
 
 def main() -> None:
+   
    speech_1 = ["Welcome", " ", "To", " ", "B", "o",
            "o", "n", "W", "o", "r", "l", "d", "!", "\U0001f600", "\n"]
    wait_1 = [".", ".", ".", "\n"]
